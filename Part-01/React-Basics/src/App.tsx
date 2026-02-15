@@ -1,7 +1,11 @@
+import ReactJSX from "./components/ReactJSX";
+
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <div>
+      <ReactJSX />
+    </div>
+  );
+};
 
-export default App
+export default App;
