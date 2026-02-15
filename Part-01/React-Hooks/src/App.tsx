@@ -1,5 +1,6 @@
 import UseEffectHook from "./hooks/UseEffectHook";
 import UseStateHook from "./hooks/UseStateHook";
+import DataFetcher from "./hooks/DataFetcher";
 
 const App = () => {
   return (
@@ -11,6 +12,7 @@ const App = () => {
       <UseStateHook />
       {/* useEffect Hook */}
       <UseEffectHook />
+      <DataFetcher />
     </div>
   );
 };
