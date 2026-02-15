@@ -1,3 +1,4 @@
+import UseEffectHook from "./hooks/UseEffectHook";
 import UseStateHook from "./hooks/UseStateHook";
 
 const App = () => {
@@ -8,6 +9,8 @@ const App = () => {
       </h1>
       {/* useState Hook */}
       <UseStateHook />
+      {/* useEffect Hook */}
+      <UseEffectHook />
     </div>
   );
 };
