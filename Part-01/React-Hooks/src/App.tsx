@@ -7,13 +7,14 @@ import CounterProvider from "./context/Practice 01/CounterProvider";
 import Counter from "./context/Practice 01/Counter";
 import AuthProvider from "./context/Practice 02/AuthProvider";
 import ProtectedComponent from "./context/Practice 02/ProtectedComponent";
+import UseRefHook from "./hooks/UseRefHook";
 
 const App = () => {
   return (
     <ThemeProvider>
       <CounterProvider>
         <AuthProvider>
-          <div className="bg-gradient-to-br from-slate-100 to-slate-200 min-h-screen">
+          <div className="bg-linear-to-br from-slate-100 to-slate-200 min-h-screen">
             <h1 className="text-6xl font-extrabold text-gray-700 text-center pt-5">
               Learn About Hooks 🪝
             </h1>
@@ -27,6 +28,8 @@ const App = () => {
             <UseContextHook />
             <Counter />
             <ProtectedComponent />
+            {/* UseRef Hook */}
+            <UseRefHook />
           </div>
         </AuthProvider>
       </CounterProvider>
